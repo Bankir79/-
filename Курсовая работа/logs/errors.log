@@ -1,0 +1,50 @@
+2025-12-04 14:25:38.923 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:25:38.945 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:38:12.353 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:38:12.375 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:38:24.867 [main] ERROR com.matrixcalculator.FileMatrixReader - File contains no valid matrix data: matrix1.txt
+2025-12-04 14:40:51.136 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:40:51.159 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:41:02.291 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 3: 'penis'
+2025-12-04 14:54:07.989 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:54:08.017 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:54:29.577 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 14:54:29.579 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 14:54:29.584 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 3x2
+2025-12-04 14:54:29.586 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:12:10.158 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:12:10.182 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:12:22.973 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 3: 'five'
+2025-12-04 15:18:41.115 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:18:41.135 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:23:36.776 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:23:36.798 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:24:04.300 [main] ERROR com.matrixcalculator.FileMatrixReader - File contains no valid matrix data: matrix1.txt
+2025-12-04 15:31:59.499 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:31:59.519 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:32:21.549 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 15:32:21.551 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 15:32:21.557 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 3x2
+2025-12-04 15:32:21.559 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:47:38.071 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:47:38.094 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 16:50:23.506 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 16:50:23.542 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 16:57:16.706 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 16:57:16.751 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 17:18:43.529 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 17:18:43.561 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-07 21:27:48.673 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-07 21:27:48.711 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:26:28.185 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:26:28.229 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:29:00.514 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 1: '1,6'
+2025-12-08 19:29:35.111 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:29:35.142 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:29:49.532 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 1: '1,6'
+2025-12-08 19:30:31.920 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:30:31.955 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:32:56.752 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:32:56.787 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:35:32.177 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:35:32.211 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3

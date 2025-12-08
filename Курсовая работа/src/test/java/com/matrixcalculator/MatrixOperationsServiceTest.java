@@ -1,0 +1,57 @@
+package com.matrixcalculator;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+
+/**
+ * Unit tests for MatrixOperationsService
+ */
+class MatrixOperationsServiceTest {
+
+    @Test
+    void testAddMatrices_Success() {
+        Matrix a = new Matrix(new double[][]{{1, 2}, {3, 4}});
+        Matrix b = new Matrix(new double[][]{{5, 6}, {7, 8}});
+        Matrix result = MatrixOperationsService.add(a, b);
+        assertArrayEquals(new double[][]{{6, 8}, {10, 12}}, result.getData());
+    }
+
+    @Test
+    void testAddMatrices_DifferentSizes_ThrowsException() {
+        Matrix a = new Matrix(new double[][]{{1, 2}});
+        Matrix b = new Matrix(new double[][]{{1, 2, 3}});
+        assertThrows(IllegalArgumentException.class, () -> {
+            MatrixOperationsService.add(a, b);
+        });
+    }
+
+    @Test
+    void testSubtractMatrices_Success() {
+        Matrix a = new Matrix(new double[][]{{5, 6}, {7, 8}});
+        Matrix b = new Matrix(new double[][]{{1, 2}, {3, 4}});
+        Matrix result = MatrixOperationsService.subtract(a, b);
+        assertArrayEquals(new double[][]{{4, 4}, {4, 4}}, result.getData());
+    }
+
+    @Test
+    void testMultiplyMatrices_Success() {
+        Matrix a = new Matrix(new double[][]{{1, 2}, {3, 4}});
+        Matrix b = new Matrix(new double[][]{{2, 0}, {1, 2}});
+        Matrix result = MatrixOperationsService.multiply(a, b);
+        assertArrayEquals(new double[][]{{4, 4}, {10, 8}}, result.getData());
+    }
+
+    @Test
+    void testDeterminant_Success() {
+        Matrix matrix = new Matrix(new double[][]{{1, 2}, {3, 4}});
+        double result = MatrixOperationsService.determinant(matrix);
+        assertEquals(-2.0, result, 0.001);
+    }
+
+    @Test
+    void testDeterminant_NonSquareMatrix_ThrowsException() {
+        Matrix matrix = new Matrix(new double[][]{{1, 2, 3}, {4, 5, 6}});
+        assertThrows(IllegalArgumentException.class, () -> {
+            MatrixOperationsService.determinant(matrix);
+        });
+    }
+}

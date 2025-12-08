@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes","u":"allclasses-index.html"},{"p":"com.matrixcalculator","l":"FileMatrixReader"},{"p":"com.matrixcalculator","l":"Matrix"},{"p":"com.matrixcalculator","l":"MatrixCalculator"},{"p":"com.matrixcalculator","l":"MatrixOperationsService"}];updateSearchResults();

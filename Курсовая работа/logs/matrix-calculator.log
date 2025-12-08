@@ -1,0 +1,1140 @@
+2025-12-04 14:25:38.903 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:25:38.923 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 14:25:38.923 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:25:38.938 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:25:38.939 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:25:38.939 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 14:25:38.940 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 14:25:38.945 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:25:38.945 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 14:25:38.945 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:25:38.949 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:25:38.949 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:25:38.949 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:25:38.951 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:25:38.951 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 14:25:38.952 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 14:25:38.955 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:25:38.955 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:25:38.955 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 14:25:38.955 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 14:25:50.834 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 14:25:50.845 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 14:25:50.845 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 14:25:50.846 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 14:25:50.846 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 14:25:50.848 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 14:25:50.848 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-04 14:25:50.849 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-04 14:25:50.850 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-04 14:25:50.850 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 14:25:50.851 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-04 14:25:50.851 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-04 14:25:50.851 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-04 14:25:50.851 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-04 14:25:50.852 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-04 14:25:50.852 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-04 14:25:50.854 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-04 14:25:50.854 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-04 14:25:50.854 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:25:50.856 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 14:25:50.856 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-04 14:25:50.856 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 14:25:50.858 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,00     13,00    108,00
+     10,00     12,00     -2,00
+     13,00     22,00     20,00
+
+2025-12-04 14:25:50.858 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-04 14:25:50.859 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-04 14:25:50.859 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-04 14:25:50.859 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:25:50.861 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 14:25:50.861 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-04 14:25:50.861 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 14:25:50.862 [main] INFO  com.matrixcalculator.MatrixCalculator -      -4,00      1,00    -90,00
+     -4,00     -4,00     -8,00
+     15,00     22,00      2,00
+
+2025-12-04 14:25:50.862 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-04 14:25:50.862 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-04 14:25:50.863 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-04 14:25:50.863 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:25:50.863 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 14:25:50.863 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:25:50.864 [main] INFO  com.matrixcalculator.MatrixCalculator -      45,00     62,00    201,00
+     48,00     50,00    264,00
+    213,00    260,00   1551,00
+
+2025-12-04 14:25:50.865 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-04 14:25:50.865 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-04 14:25:50.865 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-04 14:25:50.865 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:25:50.866 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-04 14:25:50.866 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -477.0
+2025-12-04 14:25:50.866 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-04 14:25:50.866 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -477.0
+2025-12-04 14:25:50.867 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-04 14:25:50.867 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-04 14:25:50.867 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:25:50.867 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-04 14:25:50.867 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 756.0
+2025-12-04 14:25:50.867 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-04 14:25:50.868 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 756.0
+2025-12-04 14:25:50.868 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 14:38:12.339 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:38:12.353 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 14:38:12.353 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:38:12.369 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:38:12.370 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:38:12.370 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 14:38:12.370 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 14:38:12.375 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:38:12.375 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 14:38:12.375 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:38:12.379 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:38:12.379 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:38:12.379 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:38:12.381 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:38:12.381 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 14:38:12.382 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 14:38:12.385 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:38:12.385 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:38:12.385 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 14:38:12.385 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 14:38:24.855 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 14:38:24.864 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 14:38:24.865 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 14:38:24.866 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 14:38:24.866 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 14:38:24.867 [main] ERROR com.matrixcalculator.FileMatrixReader - File contains no valid matrix data: matrix1.txt
+2025-12-04 14:38:24.868 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: File contains no valid matrix data: matrix1.txt
+2025-12-04 14:38:24.868 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 14:40:51.120 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:40:51.136 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 14:40:51.136 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:40:51.150 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:40:51.151 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:40:51.151 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 14:40:51.151 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 14:40:51.157 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:40:51.158 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 14:40:51.159 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:40:51.162 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:40:51.162 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:40:51.162 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:40:51.164 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:40:51.164 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 14:40:51.166 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 14:40:51.170 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:40:51.170 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:40:51.170 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 14:40:51.171 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 14:41:02.280 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 14:41:02.289 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 14:41:02.289 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 14:41:02.290 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 14:41:02.290 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 14:41:02.291 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 3: 'penis'
+2025-12-04 14:41:02.291 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: Invalid number format in line 1, column 3: 'penis'
+2025-12-04 14:41:02.292 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 14:54:07.974 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:54:07.989 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 14:54:07.989 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:54:08.013 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:54:08.013 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:54:08.013 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 14:54:08.013 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 14:54:08.017 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:54:08.017 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 14:54:08.017 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 14:54:08.022 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:54:08.022 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:54:08.022 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:54:08.025 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:54:08.025 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 14:54:08.025 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 14:54:08.025 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:54:08.025 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 14:54:08.025 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 14:54:08.025 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 14:54:29.556 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 14:54:29.566 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 14:54:29.567 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 14:54:29.568 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 14:54:29.569 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 14:54:29.570 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 2
+2025-12-04 14:54:29.570 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x2 from matrix1.txt
+2025-12-04 14:54:29.571 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-04 14:54:29.571 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-04 14:54:29.572 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 14:54:29.572 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 2x3 from matrix2.txt
+2025-12-04 14:54:29.572 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x2, B=2x3
+2025-12-04 14:54:29.572 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-04 14:54:29.573 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 2
+Matrix B: 2 x 3
+==================================================
+
+2025-12-04 14:54:29.574 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-04 14:54:29.574 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-04 14:54:29.575 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-04 14:54:29.575 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-04 14:54:29.576 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 14:54:29.577 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 14:54:29.577 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 14:54:29.577 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot perform operation 'ADDITION': Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 14:54:29.578 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-04 14:54:29.578 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-04 14:54:29.579 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 14:54:29.579 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 14:54:29.579 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 14:54:29.579 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot perform operation 'SUBTRACTION (A - B)': Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 14:54:29.581 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-04 14:54:29.581 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-04 14:54:29.581 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 14:54:29.581 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 14:54:29.582 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 14:54:29.583 [main] INFO  com.matrixcalculator.MatrixCalculator -      19,00     22,00    105,00
+     64,00     74,00    318,00
+     38,00     44,00    210,00
+
+2025-12-04 14:54:29.583 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-04 14:54:29.584 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-04 14:54:29.584 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-04 14:54:29.584 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:54:29.584 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x2
+2025-12-04 14:54:29.584 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 3x2
+2025-12-04 14:54:29.584 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot calculate DETERMINANT OF MATRIX A: Matrix must be square for determinant calculation
+2025-12-04 14:54:29.585 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-04 14:54:29.585 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-04 14:54:29.585 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 14:54:29.585 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 14:54:29.586 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 14:54:29.586 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot calculate DETERMINANT OF MATRIX B: Matrix must be square for determinant calculation
+2025-12-04 14:54:29.586 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 15:12:10.142 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:12:10.158 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:12:10.158 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:12:10.177 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:12:10.177 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:12:10.177 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 15:12:10.177 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:12:10.181 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:12:10.181 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 15:12:10.182 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:12:10.184 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:12:10.184 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:12:10.184 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:12:10.186 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:12:10.186 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 15:12:10.187 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 15:12:10.190 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:12:10.191 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:12:10.191 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 15:12:10.191 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 15:12:22.960 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 15:12:22.971 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 15:12:22.971 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 15:12:22.971 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 15:12:22.972 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 15:12:22.973 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 3: 'five'
+2025-12-04 15:12:22.975 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: Invalid number format in line 1, column 3: 'five'
+2025-12-04 15:12:22.975 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 15:18:41.102 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:18:41.115 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:18:41.115 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:18:41.128 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:18:41.129 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:18:41.129 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 15:18:41.129 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:18:41.135 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:18:41.135 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 15:18:41.135 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:18:41.138 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:18:41.138 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:18:41.138 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:18:41.140 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:18:41.140 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 15:18:41.141 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 15:18:41.143 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:18:41.144 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:18:41.144 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 15:18:41.144 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 15:18:59.439 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 15:18:59.449 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 15:18:59.449 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 15:18:59.451 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 15:18:59.451 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 15:18:59.453 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 15:18:59.453 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-04 15:18:59.454 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-04 15:18:59.454 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-04 15:18:59.455 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 15:18:59.455 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-04 15:18:59.455 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-04 15:18:59.455 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-04 15:18:59.456 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-04 15:18:59.456 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-04 15:18:59.456 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-04 15:18:59.457 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-04 15:18:59.458 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-04 15:18:59.459 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:18:59.459 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 15:18:59.459 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-04 15:18:59.459 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 15:18:59.461 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,00      8,00    113,00
+     10,00     45,00     14,00
+     76,00     37,00     -2,00
+
+2025-12-04 15:18:59.462 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-04 15:18:59.463 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-04 15:18:59.463 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-04 15:18:59.464 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:18:59.464 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 15:18:59.464 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-04 15:18:59.464 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:18:59.465 [main] INFO  com.matrixcalculator.MatrixCalculator -      -4,00     -4,00    -85,00
+     -4,00     29,00      8,00
+    -72,00    -29,00     -6,00
+
+2025-12-04 15:18:59.466 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-04 15:18:59.467 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-04 15:18:59.467 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-04 15:18:59.468 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:18:59.468 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-04 15:18:59.468 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:18:59.469 [main] INFO  com.matrixcalculator.MatrixCalculator -    1055,00    484,00    133,00
+   1088,00    677,00    430,00
+   -258,00    -88,00    202,00
+
+2025-12-04 15:18:59.469 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-04 15:18:59.470 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-04 15:18:59.470 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-04 15:18:59.470 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:18:59.470 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-04 15:18:59.470 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -992.0
+2025-12-04 15:18:59.470 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-04 15:18:59.470 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -992.0
+2025-12-04 15:18:59.471 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-04 15:18:59.471 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-04 15:18:59.471 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:18:59.471 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-04 15:18:59.471 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -34906.0
+2025-12-04 15:18:59.471 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-04 15:18:59.473 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: -34906.0
+2025-12-04 15:18:59.473 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 15:23:36.762 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:23:36.776 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:23:36.776 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:23:36.792 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:23:36.793 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:23:36.793 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 15:23:36.793 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:23:36.797 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:23:36.798 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 15:23:36.798 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:23:36.801 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:23:36.801 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:23:36.801 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:23:36.802 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:23:36.803 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 15:23:36.804 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 15:23:36.807 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:23:36.807 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:23:36.807 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 15:23:36.807 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 15:24:04.289 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 15:24:04.299 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 15:24:04.299 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 15:24:04.300 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 15:24:04.300 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 15:24:04.300 [main] ERROR com.matrixcalculator.FileMatrixReader - File contains no valid matrix data: matrix1.txt
+2025-12-04 15:24:04.301 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: File contains no valid matrix data: matrix1.txt
+2025-12-04 15:24:04.302 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 15:31:59.483 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:31:59.499 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:31:59.499 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:31:59.513 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:31:59.514 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:31:59.514 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 15:31:59.514 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:31:59.518 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:31:59.519 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 15:31:59.519 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:31:59.521 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:31:59.523 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:31:59.523 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:31:59.525 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:31:59.525 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 15:31:59.526 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 15:31:59.528 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:31:59.528 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:31:59.528 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 15:31:59.528 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-04 15:32:21.529 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-04 15:32:21.538 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-04 15:32:21.538 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-04 15:32:21.539 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-04 15:32:21.539 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-04 15:32:21.541 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 2
+2025-12-04 15:32:21.541 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x2 from matrix1.txt
+2025-12-04 15:32:21.542 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-04 15:32:21.543 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-04 15:32:21.543 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-04 15:32:21.543 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 2x3 from matrix2.txt
+2025-12-04 15:32:21.543 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x2, B=2x3
+2025-12-04 15:32:21.543 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-04 15:32:21.545 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 2
+Matrix B: 2 x 3
+==================================================
+
+2025-12-04 15:32:21.545 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-04 15:32:21.546 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-04 15:32:21.547 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-04 15:32:21.547 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-04 15:32:21.548 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:32:21.548 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 15:32:21.549 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 15:32:21.549 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot perform operation 'ADDITION': Incompatible sizes for addition: 3x2 and 2x3
+2025-12-04 15:32:21.550 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-04 15:32:21.550 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-04 15:32:21.550 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:32:21.551 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 15:32:21.551 [main] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 15:32:21.551 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot perform operation 'SUBTRACTION (A - B)': Incompatible sizes for subtraction: 3x2 and 2x3
+2025-12-04 15:32:21.552 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-04 15:32:21.552 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-04 15:32:21.552 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:32:21.553 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x2, Matrix B: 2x3
+2025-12-04 15:32:21.553 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:32:21.555 [main] INFO  com.matrixcalculator.MatrixCalculator -      47,00     54,00    117,00
+     98,00    114,00    720,00
+    187,00    220,00   2211,00
+
+2025-12-04 15:32:21.555 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-04 15:32:21.555 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-04 15:32:21.555 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-04 15:32:21.557 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:32:21.557 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x2
+2025-12-04 15:32:21.557 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 3x2
+2025-12-04 15:32:21.558 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot calculate DETERMINANT OF MATRIX A: Matrix must be square for determinant calculation
+2025-12-04 15:32:21.559 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-04 15:32:21.559 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-04 15:32:21.559 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:32:21.559 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:32:21.559 [main] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:32:21.559 [main] WARN  com.matrixcalculator.MatrixCalculator - Cannot calculate DETERMINANT OF MATRIX B: Matrix must be square for determinant calculation
+2025-12-04 15:32:21.560 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-04 15:47:38.055 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:47:38.071 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-04 15:47:38.071 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-04 15:47:38.087 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-04 15:47:38.087 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:47:38.087 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-04 15:47:38.087 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-04 15:47:38.094 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:47:38.094 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-04 15:47:38.094 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-04 15:47:38.099 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-04 15:47:38.099 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:47:38.099 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-04 15:47:38.099 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-04 15:47:38.099 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-04 15:47:38.104 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-04 15:47:38.107 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-04 15:47:38.107 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-04 15:47:38.107 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-04 15:47:38.107 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-06 16:50:23.477 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 16:50:23.506 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-06 16:50:23.506 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 16:50:23.530 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-06 16:50:23.532 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:50:23.532 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-06 16:50:23.533 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-06 16:50:23.541 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 16:50:23.541 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-06 16:50:23.542 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 16:50:23.548 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-06 16:50:23.549 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:50:23.549 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-06 16:50:23.554 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 16:50:23.554 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-06 16:50:23.556 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-06 16:50:23.561 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 16:50:23.563 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:50:23.564 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-06 16:50:23.564 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-06 16:57:16.683 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 16:57:16.706 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-06 16:57:16.706 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 16:57:16.739 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-06 16:57:16.741 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:57:16.741 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-06 16:57:16.741 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-06 16:57:16.749 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 16:57:16.751 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-06 16:57:16.751 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 16:57:16.755 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-06 16:57:16.755 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:57:16.755 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-06 16:57:16.759 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 16:57:16.759 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-06 16:57:16.761 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-06 16:57:16.767 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 16:57:16.767 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 16:57:16.767 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-06 16:57:16.767 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-06 17:18:43.505 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 17:18:43.529 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-06 17:18:43.529 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-06 17:18:43.552 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-06 17:18:43.553 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 17:18:43.553 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-06 17:18:43.553 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-06 17:18:43.560 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 17:18:43.561 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-06 17:18:43.561 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-06 17:18:43.565 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-06 17:18:43.566 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 17:18:43.566 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-06 17:18:43.570 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 17:18:43.571 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-06 17:18:43.572 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-06 17:18:43.576 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 17:18:43.577 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-06 17:18:43.577 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-06 17:18:43.577 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-06 17:19:44.374 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-06 17:19:44.393 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-06 17:19:44.394 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-06 17:19:44.396 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-06 17:19:44.397 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-06 17:19:44.424 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-06 17:19:44.424 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-06 17:19:44.426 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-06 17:19:44.427 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-06 17:19:44.428 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-06 17:19:44.430 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-06 17:19:44.432 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-06 17:19:44.432 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-06 17:19:44.435 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-06 17:19:44.436 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-06 17:19:44.436 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-06 17:19:44.438 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-06 17:19:44.439 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-06 17:19:44.442 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-06 17:19:44.444 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-06 17:19:44.444 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-06 17:19:44.444 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-06 17:19:44.451 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,00     12,00    112,00
+     14,00     17,00     -2,00
+     15,00     15,00     31,00
+
+2025-12-06 17:19:44.452 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-06 17:19:44.453 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-06 17:19:44.453 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-06 17:19:44.454 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-06 17:19:44.455 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-06 17:19:44.457 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-06 17:19:44.457 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-06 17:19:44.460 [main] INFO  com.matrixcalculator.MatrixCalculator -      -4,00      0,00    -86,00
+      0,00      1,00     -8,00
+     29,00      7,00    -13,00
+
+2025-12-06 17:19:44.463 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-06 17:19:44.465 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-06 17:19:44.465 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-06 17:19:44.466 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-06 17:19:44.467 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-06 17:19:44.467 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-06 17:19:44.470 [main] INFO  com.matrixcalculator.MatrixCalculator -     -44,00    106,00    403,00
+    133,00     94,00    610,00
+    124,00    256,00   2409,00
+
+2025-12-06 17:19:44.471 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-06 17:19:44.472 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-06 17:19:44.472 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-06 17:19:44.473 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 17:19:44.474 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-06 17:19:44.474 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2475.0
+2025-12-06 17:19:44.475 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-06 17:19:44.475 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -2475.0
+2025-12-06 17:19:44.476 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-06 17:19:44.476 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-06 17:19:44.476 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-06 17:19:44.477 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-06 17:19:44.477 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 8086.0
+2025-12-06 17:19:44.478 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-06 17:19:44.479 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 8086.0
+2025-12-06 17:19:44.479 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-07 21:27:48.646 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-07 21:27:48.673 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-07 21:27:48.673 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-07 21:27:48.699 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-07 21:27:48.699 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-07 21:27:48.699 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-07 21:27:48.699 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-07 21:27:48.709 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-07 21:27:48.709 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-07 21:27:48.711 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-07 21:27:48.717 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-07 21:27:48.717 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-07 21:27:48.717 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-07 21:27:48.721 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-07 21:27:48.721 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-07 21:27:48.721 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-07 21:27:48.728 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-07 21:27:48.728 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-07 21:27:48.728 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-07 21:27:48.728 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-07 21:28:03.436 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-07 21:28:03.457 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-07 21:28:03.457 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-07 21:28:03.460 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-07 21:28:03.461 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-07 21:28:03.464 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-07 21:28:03.465 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-07 21:28:03.467 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-07 21:28:03.469 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-07 21:28:03.471 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-07 21:28:03.472 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-07 21:28:03.473 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-07 21:28:03.474 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-07 21:28:03.475 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-07 21:28:03.476 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-07 21:28:03.477 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-07 21:28:03.480 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-07 21:28:03.480 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-07 21:28:03.484 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-07 21:28:03.487 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-07 21:28:03.487 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-07 21:28:03.487 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-07 21:28:03.496 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,00     12,00    112,00
+     14,00     17,00     -2,00
+     15,00     15,00     31,00
+
+2025-12-07 21:28:03.498 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-07 21:28:03.501 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-07 21:28:03.501 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-07 21:28:03.502 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-07 21:28:03.503 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-07 21:28:03.503 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-07 21:28:03.503 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-07 21:28:03.506 [main] INFO  com.matrixcalculator.MatrixCalculator -      -4,00      0,00    -86,00
+      0,00      1,00     -8,00
+     29,00      7,00    -13,00
+
+2025-12-07 21:28:03.506 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-07 21:28:03.507 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-07 21:28:03.507 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-07 21:28:03.508 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-07 21:28:03.509 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-07 21:28:03.509 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-07 21:28:03.512 [main] INFO  com.matrixcalculator.MatrixCalculator -     -44,00    106,00    403,00
+    133,00     94,00    610,00
+    124,00    256,00   2409,00
+
+2025-12-07 21:28:03.513 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-07 21:28:03.514 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-07 21:28:03.514 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-07 21:28:03.516 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-07 21:28:03.518 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-07 21:28:03.518 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2475.0
+2025-12-07 21:28:03.519 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-07 21:28:03.520 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -2475.0
+2025-12-07 21:28:03.520 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-07 21:28:03.520 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-07 21:28:03.521 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-07 21:28:03.521 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-07 21:28:03.521 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 8086.0
+2025-12-07 21:28:03.522 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-07 21:28:03.522 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 8086.0
+2025-12-07 21:28:03.523 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:26:28.156 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:26:28.185 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-08 19:26:28.185 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:26:28.219 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:26:28.220 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:26:28.220 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-08 19:26:28.220 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:26:28.228 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:26:28.229 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-08 19:26:28.229 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:26:28.233 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:26:28.234 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:26:28.234 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:26:28.239 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:26:28.240 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-08 19:26:28.241 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-08 19:26:28.247 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:26:28.247 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:26:28.247 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-08 19:26:28.248 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:26:44.379 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:26:44.397 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:26:44.397 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:26:44.399 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:26:44.400 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:26:44.423 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:26:44.424 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-08 19:26:44.425 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-08 19:26:44.428 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-08 19:26:44.429 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:26:44.431 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-08 19:26:44.432 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-08 19:26:44.433 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-08 19:26:44.434 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-08 19:26:44.435 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-08 19:26:44.435 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-08 19:26:44.437 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-08 19:26:44.439 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-08 19:26:44.441 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:26:44.443 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:26:44.443 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-08 19:26:44.444 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:26:44.450 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,00     12,00    112,00
+     14,00     17,00     -2,00
+     15,00     15,00     31,00
+
+2025-12-08 19:26:44.451 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-08 19:26:44.452 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-08 19:26:44.453 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-08 19:26:44.453 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:26:44.453 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:26:44.453 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-08 19:26:44.455 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:26:44.457 [main] INFO  com.matrixcalculator.MatrixCalculator -      -4,00      0,00    -86,00
+      0,00      1,00     -8,00
+     29,00      7,00    -13,00
+
+2025-12-08 19:26:44.457 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-08 19:26:44.460 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-08 19:26:44.460 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-08 19:26:44.460 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:26:44.461 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:26:44.461 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:26:44.463 [main] INFO  com.matrixcalculator.MatrixCalculator -     -44,00    106,00    403,00
+    133,00     94,00    610,00
+    124,00    256,00   2409,00
+
+2025-12-08 19:26:44.464 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-08 19:26:44.464 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-08 19:26:44.464 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-08 19:26:44.465 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:26:44.466 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:26:44.466 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2475.0
+2025-12-08 19:26:44.467 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:26:44.467 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -2475.0
+2025-12-08 19:26:44.468 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-08 19:26:44.468 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-08 19:26:44.468 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:26:44.469 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:26:44.469 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 8086.0
+2025-12-08 19:26:44.470 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:26:44.470 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 8086.0
+2025-12-08 19:26:44.471 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:29:00.487 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:29:00.508 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:29:00.509 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:29:00.511 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:29:00.512 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:29:00.514 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 1: '1,6'
+2025-12-08 19:29:00.518 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: Invalid number format in line 1, column 1: '1,6'
+2025-12-08 19:29:00.519 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:29:35.087 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:29:35.109 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-08 19:29:35.111 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:29:35.133 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:29:35.133 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:29:35.134 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-08 19:29:35.134 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:29:35.141 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:29:35.142 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-08 19:29:35.142 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:29:35.148 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:29:35.149 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:29:35.149 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:29:35.154 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:29:35.154 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-08 19:29:35.156 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-08 19:29:35.162 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:29:35.163 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:29:35.163 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-08 19:29:35.163 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:29:49.508 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:29:49.528 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:29:49.528 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:29:49.530 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:29:49.530 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:29:49.532 [main] ERROR com.matrixcalculator.FileMatrixReader - Invalid number format in file matrix1.txt at line 1, column 1: '1,6'
+2025-12-08 19:29:49.535 [main] WARN  com.matrixcalculator.MatrixCalculator - Data format error: Invalid number format in line 1, column 1: '1,6'
+2025-12-08 19:29:49.536 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:30:31.899 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:30:31.920 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-08 19:30:31.920 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:30:31.944 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:30:31.945 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:30:31.945 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-08 19:30:31.945 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:30:31.954 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:30:31.954 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-08 19:30:31.955 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:30:31.960 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:30:31.960 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:30:31.961 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:30:31.965 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:30:31.965 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-08 19:30:31.967 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-08 19:30:31.973 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:30:31.975 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:30:31.975 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-08 19:30:31.975 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:30:43.097 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:30:43.116 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:30:43.116 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:30:43.118 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:30:43.118 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:30:43.120 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:30:43.121 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-08 19:30:43.124 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-08 19:30:43.124 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-08 19:30:43.125 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:30:43.126 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-08 19:30:43.126 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-08 19:30:43.127 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-08 19:30:43.129 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-08 19:30:43.130 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-08 19:30:43.130 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-08 19:30:43.133 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-08 19:30:43.133 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-08 19:30:43.135 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:30:43.136 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:30:43.137 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-08 19:30:43.137 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:30:43.142 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,60     12,00    112,00
+     14,00     17,40     -2,00
+     15,00     15,00     31,00
+
+2025-12-08 19:30:43.143 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-08 19:30:43.145 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-08 19:30:43.146 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-08 19:30:43.146 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:30:43.147 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:30:43.147 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-08 19:30:43.147 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:30:43.149 [main] INFO  com.matrixcalculator.MatrixCalculator -      -3,40      0,00    -86,00
+      0,00      1,40     -8,00
+     29,00      7,00    -13,00
+
+2025-12-08 19:30:43.149 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-08 19:30:43.152 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-08 19:30:43.152 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-08 19:30:43.153 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:30:43.153 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:30:43.153 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:30:43.156 [main] INFO  com.matrixcalculator.MatrixCalculator -     -41,00    109,60    462,40
+    135,80     97,20    611,20
+    124,00    256,00   2409,00
+
+2025-12-08 19:30:43.157 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-08 19:30:43.158 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-08 19:30:43.158 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-08 19:30:43.159 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:30:43.160 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:30:43.161 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2502.04
+2025-12-08 19:30:43.161 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:30:43.162 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -2502.04
+2025-12-08 19:30:43.162 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-08 19:30:43.162 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-08 19:30:43.162 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:30:43.163 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:30:43.164 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 8086.0
+2025-12-08 19:30:43.164 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:30:43.165 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 8086.0
+2025-12-08 19:30:43.165 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:32:56.728 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:32:56.752 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-08 19:32:56.752 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:32:56.775 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:32:56.776 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:32:56.776 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-08 19:32:56.776 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:32:56.784 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:32:56.785 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-08 19:32:56.787 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:32:56.792 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:32:56.792 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:32:56.792 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:32:56.796 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:32:56.797 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-08 19:32:56.799 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-08 19:32:56.805 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:32:56.805 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:32:56.806 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-08 19:32:56.806 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:33:32.503 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:33:32.534 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:33:32.534 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:33:32.537 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:33:32.537 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:33:32.539 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 5
+2025-12-08 19:33:32.541 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 5x5 from matrix1.txt
+2025-12-08 19:33:32.541 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-08 19:33:32.543 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-08 19:33:32.543 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 5
+2025-12-08 19:33:32.545 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 5x5 from matrix2.txt
+2025-12-08 19:33:32.545 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=5x5, B=5x5
+2025-12-08 19:33:32.545 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-08 19:33:32.548 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 5 x 5
+Matrix B: 5 x 5
+==================================================
+
+2025-12-08 19:33:32.550 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-08 19:33:32.550 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-08 19:33:32.552 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-08 19:33:32.555 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-08 19:33:32.557 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:33:32.557 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 5x5, Matrix B: 5x5
+2025-12-08 19:33:32.559 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 5x5
+2025-12-08 19:33:32.559 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:33:32.570 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,60     12,00    112,00     95,93    562,00
+     14,00     17,40     -2,00  93839,00     29,00
+     15,00     15,00     31,00   -495,00      0,73
+    617,00   -777,00    555,00     45,00      1,33
+      3,00     -4,00    337,00      6,00      5,00
+
+2025-12-08 19:33:32.570 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-08 19:33:32.572 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-08 19:33:32.574 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-08 19:33:32.574 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:33:32.576 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 5x5, Matrix B: 5x5
+2025-12-08 19:33:32.576 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 5x5
+2025-12-08 19:33:32.576 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:33:32.581 [main] INFO  com.matrixcalculator.MatrixCalculator -      -3,40      0,00    -86,00     81,93    548,00
+      0,00      1,40     -8,00  93827,00     17,00
+     29,00      7,00    -13,00   -505,00     -0,73
+   -271,00  -1221,00   -111,00      1,00     -0,67
+     -1,00      8,00   -329,00      2,00     -1,00
+
+2025-12-08 19:33:32.584 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-08 19:33:32.586 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-08 19:33:32.586 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-08 19:33:32.586 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:33:32.588 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 5x5, Matrix B: 5x5
+2025-12-08 19:33:32.588 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:33:32.595 [main] INFO  com.matrixcalculator.MatrixCalculator -   40553,92  16522,06 214891,09   3178,66   1810,62
+41662033,8020830885,2031254659,202064452,40  94003,75
+-221876,00-110744,00-164091,00 -10735,00   -273,43
+   2530,66   -961,98  26782,89  -3166,34  -4596,95
+   1771,00    914,00   2191,00    131,00     31,92
+
+2025-12-08 19:33:32.595 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-08 19:33:32.595 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-08 19:33:32.595 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-08 19:33:32.595 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:33:32.595 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 5x5
+2025-12-08 19:33:32.595 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 4.679049602169126E12
+2025-12-08 19:33:32.600 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:33:32.600 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: 4.679049602169126E12
+2025-12-08 19:33:32.600 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-08 19:33:32.602 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-08 19:33:32.602 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:33:32.602 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 5x5
+2025-12-08 19:33:32.604 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 1150424.5600000024
+2025-12-08 19:33:32.605 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:33:32.607 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 1150424.5600000024
+2025-12-08 19:33:32.607 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
+2025-12-08 19:35:32.153 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:35:32.177 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x3
+2025-12-08 19:35:32.177 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Matrix must be square for determinant calculation. Size: 2x3
+2025-12-08 19:35:32.200 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:35:32.200 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:35:32.201 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 2x2
+2025-12-08 19:35:32.201 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:35:32.209 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:35:32.211 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 1x2, Matrix B: 1x3
+2025-12-08 19:35:32.211 [Test worker] ERROR com.matrixcalculator.MatrixOperationsService - Incompatible sizes for addition: 1x2 and 1x3
+2025-12-08 19:35:32.215 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:35:32.216 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:35:32.216 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:35:32.222 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:35:32.223 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 2x2
+2025-12-08 19:35:32.224 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -2.0
+2025-12-08 19:35:32.230 [Test worker] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:35:32.230 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 2x2, Matrix B: 2x2
+2025-12-08 19:35:32.230 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 2x2
+2025-12-08 19:35:32.230 [Test worker] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:35:52.639 [main] INFO  com.matrixcalculator.MatrixCalculator - Starting matrix calculator application
+2025-12-08 19:35:52.662 [main] DEBUG com.matrixcalculator.MatrixCalculator - Command line arguments: [matrix1.txt, matrix2.txt]
+2025-12-08 19:35:52.662 [main] INFO  com.matrixcalculator.MatrixCalculator - Executing matrix operations with files: matrix1.txt and matrix2.txt
+2025-12-08 19:35:52.665 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix1.txt
+2025-12-08 19:35:52.667 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix1.txt
+2025-12-08 19:35:52.669 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:35:52.670 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix1.txt
+2025-12-08 19:35:52.672 [main] INFO  com.matrixcalculator.FileMatrixReader - Reading matrix from file: matrix2.txt
+2025-12-08 19:35:52.673 [main] DEBUG com.matrixcalculator.FileMatrixReader - File path: matrix2.txt
+2025-12-08 19:35:52.674 [main] DEBUG com.matrixcalculator.FileMatrixReader - Setting expected columns: 3
+2025-12-08 19:35:52.674 [main] INFO  com.matrixcalculator.FileMatrixReader - Successfully read matrix 3x3 from matrix2.txt
+2025-12-08 19:35:52.675 [main] INFO  com.matrixcalculator.MatrixCalculator - Matrices loaded successfully: A=3x3, B=3x3
+2025-12-08 19:35:52.676 [main] DEBUG com.matrixcalculator.MatrixCalculator - Displaying matrix information
+2025-12-08 19:35:52.676 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+==================================================
+MATRIX INFORMATION:
+Matrix A: 3 x 3
+Matrix B: 3 x 3
+==================================================
+
+2025-12-08 19:35:52.677 [main] INFO  com.matrixcalculator.MatrixCalculator - Performing all matrix operations
+2025-12-08 19:35:52.678 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+CALCULATION RESULTS:
+2025-12-08 19:35:52.680 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: ADDITION
+2025-12-08 19:35:52.680 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+ADDITION:
+2025-12-08 19:35:52.682 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix addition
+2025-12-08 19:35:52.683 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:35:52.683 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for addition: 3x3
+2025-12-08 19:35:52.683 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix addition completed successfully
+2025-12-08 19:35:52.691 [main] INFO  com.matrixcalculator.MatrixCalculator -       6,60     12,00    116,00
+     14,00     17,40     -2,00
+     15,00     15,00     31,00
+
+2025-12-08 19:35:52.692 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'ADDITION' completed successfully
+2025-12-08 19:35:52.694 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: SUBTRACTION (A - B)
+2025-12-08 19:35:52.694 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+SUBTRACTION (A - B):
+2025-12-08 19:35:52.695 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix subtraction
+2025-12-08 19:35:52.696 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:35:52.696 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrices have compatible dimensions for subtraction: 3x3
+2025-12-08 19:35:52.696 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix subtraction completed successfully
+2025-12-08 19:35:52.700 [main] INFO  com.matrixcalculator.MatrixCalculator -      -3,40      0,00    -82,00
+      0,00      1,40     -8,00
+     29,00      7,00    -13,00
+
+2025-12-08 19:35:52.701 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'SUBTRACTION (A - B)' completed successfully
+2025-12-08 19:35:52.702 [main] DEBUG com.matrixcalculator.MatrixCalculator - Performing operation: MULTIPLICATION
+2025-12-08 19:35:52.702 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+MULTIPLICATION:
+2025-12-08 19:35:52.703 [main] INFO  com.matrixcalculator.MatrixOperationsService - Executing matrix multiplication
+2025-12-08 19:35:52.703 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix A: 3x3, Matrix B: 3x3
+2025-12-08 19:35:52.704 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix multiplication completed successfully
+2025-12-08 19:35:52.706 [main] INFO  com.matrixcalculator.MatrixCalculator -     -69,00    125,60    550,40
+    135,80     97,20    611,20
+    124,00    256,00   2409,00
+
+2025-12-08 19:35:52.708 [main] INFO  com.matrixcalculator.MatrixCalculator - Operation 'MULTIPLICATION' completed successfully
+2025-12-08 19:35:52.708 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX A
+2025-12-08 19:35:52.709 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX A:
+2025-12-08 19:35:52.709 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:35:52.710 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:35:52.712 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: -3021.2400000000002
+2025-12-08 19:35:52.714 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:35:52.715 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX A calculated successfully: -3021.2400000000002
+2025-12-08 19:35:52.716 [main] DEBUG com.matrixcalculator.MatrixCalculator - Calculating determinant: DETERMINANT OF MATRIX B
+2025-12-08 19:35:52.716 [main] INFO  com.matrixcalculator.MatrixCalculator - 
+DETERMINANT OF MATRIX B:
+2025-12-08 19:35:52.716 [main] INFO  com.matrixcalculator.MatrixOperationsService - Calculating matrix determinant
+2025-12-08 19:35:52.717 [main] DEBUG com.matrixcalculator.MatrixOperationsService - Matrix size: 3x3
+2025-12-08 19:35:52.717 [main] INFO  com.matrixcalculator.MatrixOperationsService - Matrix determinant calculated: 8086.0
+2025-12-08 19:35:52.718 [main] INFO  com.matrixcalculator.MatrixCalculator - Result: {:.2f}
+2025-12-08 19:35:52.718 [main] INFO  com.matrixcalculator.MatrixCalculator - DETERMINANT OF MATRIX B calculated successfully: 8086.0
+2025-12-08 19:35:52.719 [main] INFO  com.matrixcalculator.MatrixCalculator - Application finished successfully
